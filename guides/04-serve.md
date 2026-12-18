@@ -2,6 +2,8 @@
 
 **Question.** The call center asks for a score while a customer is on the line. What should the service refuse to answer?
 
+C17 switched to an annual contract at noon and calls at 1 p.m. about the first bill. Call center staff see the risk score on screen and use it to decide whether to offer a retention discount. The discount is a fictional detail of this exercise.
+
 ## Predict
 
 Look at the five requests below. For each one, write down the status code you expect and whether the answer could mislead May.

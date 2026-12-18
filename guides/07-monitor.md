@@ -1,6 +1,6 @@
 # Module 7 · Monitor
 
-**Question.** Every request succeeds and the service is fast. Is anything wrong?
+**Question.** May sees far fewer new customers in her queue. Every request succeeds and the service is fast. Do new customers still arrive, and what does the system think they are?
 
 ## Predict
 
@@ -25,13 +25,15 @@ Open `c17-drift.html` in a browser and find `tenure_months`.
 
 ## Compare
 
-The report flags drift on `tenure_months`. In the reference window 10 of 100 customers have a tenure of 61. Today 55 of 100 do.
+The report flags drift on `tenure_months`. In the reference window 90 of 100 requests have a tenure of 2 and 10 have 61. Today 45 have 2 and 55 have 61.
+
+That answers May. The same number of requests arrives, but half as many look like new customers, so they score low and drop out of her top 20. The report cannot say why. A unit error and a campaign that brings back long-term customers produce the same chart. Compare the feed with verified signup dates to tell them apart.
 
 The data in this demo has only two values per window. Look at the two distributions before you trust the flag.
 
 ## Discuss
 
-- Drift says the input changed. Does it say the model is worse?
+- Drift says the input changed. Does it say the model is worse? Is it a reason to retrain?
 - Real outcomes arrive after 30 days. What can you watch on day 1?
 - Who should get this alert: the engineer on call, the data owner, or May?
 

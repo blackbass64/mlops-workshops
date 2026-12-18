@@ -46,7 +46,7 @@ The cloud release is a paper exercise. No account is needed.
 ```text
 Registry         image copied, digest D2
 Service          revision R2 uses D2, traffic R1 100%, R2 0%
-agent → service  200 replay-v0
+call center → service  200 replay-v0
 tester → R2      403
 tester → R2      200 replay-v1 0.9723   (after access is corrected)
 ```
