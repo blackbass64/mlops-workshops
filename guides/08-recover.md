@@ -15,7 +15,7 @@ Write down `HOLD` or `READY` for each step.
 ## Run
 
 ```bash
-python -m reference.recover
+uv run python -m reference.recover
 ```
 
 ## Compare

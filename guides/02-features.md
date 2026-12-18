@@ -9,8 +9,8 @@ The model expects `tenure` in months. Today's feed sends the number of days sinc
 ## Run
 
 ```bash
-python -m reference.replay baseline
-python -m reference.replay incoming
+uv run python -m reference.replay baseline
+uv run python -m reference.replay incoming
 ```
 
 ## Compare
@@ -25,7 +25,7 @@ Both runs succeed. Nothing crashes and nothing is logged as an error.
 Now test your own fix. Replace `N` with the value the model should have received:
 
 ```bash
-python -m reference.replay check N
+uv run python -m reference.replay check N
 ```
 
 The replay stores results for 2 and 61 only. Any other value prints `No stored result`.

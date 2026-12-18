@@ -67,7 +67,7 @@ Ready for class.
 
 ## Modules
 
-Run every command from the repository root. With uv, put `uv run` in front of each `python` command. With pip, activate `.venv` first.
+Run every command from the repository root. The guides and the class slides write each command with `uv run` in front. With pip, activate `.venv` first and leave out `uv run`.
 
 | Module | Question | Tool | Guide |
 |---|---|---|---|

@@ -18,7 +18,7 @@ Write down which numbers describe the system and which describe the input. Which
 This part needs Evidently. Without it, use the paper report from class.
 
 ```bash
-python -m reference.drift
+uv run python -m reference.drift
 ```
 
 Open `c17-drift.html` in a browser and find `tenure_months`.
@@ -30,6 +30,17 @@ The report flags drift on `tenure_months`. In the reference window 90 of 100 req
 That answers May. The same number of requests arrives, but half as many look like new customers, so they score low and drop out of her top 20. The report cannot say why. A unit error and a campaign that brings back long-term customers produce the same chart. Compare the feed with verified signup dates to tell them apart.
 
 The data in this demo has only two values per window. Look at the two distributions before you trust the flag.
+
+## Tell May
+
+Write a 30-second update that May can act on. You do not need the cause to send it.
+
+| Part | Your sentence |
+|---|---|
+| What we see | |
+| What we do not know | |
+| What we are checking | |
+| What you do meanwhile | |
 
 ## Discuss
 

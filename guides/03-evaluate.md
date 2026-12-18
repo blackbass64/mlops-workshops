@@ -11,7 +11,7 @@ Choose A or B from the paper cards and write down your reason **before** you ope
 First check which file is which:
 
 ```bash
-python -m reference.evidence
+uv run python -m reference.evidence
 ```
 
 This prints each candidate file with its SHA-256 hash. The file names are `model_backup.json` and `model_final.json`. The name does not tell you which one is better.
@@ -19,8 +19,8 @@ This prints each candidate file with its SHA-256 hash. The file names are `model
 Then log both candidates and open the UI:
 
 ```bash
-python -m reference.track
-mlflow ui --backend-store-uri sqlite:///workshop.db --port 5001
+uv run python -m reference.track
+uv run mlflow ui --backend-store-uri sqlite:///workshop.db --port 5001
 ```
 
 Open http://127.0.0.1:5001, choose the experiment **C17**, select both runs and click **Compare**.
@@ -45,8 +45,8 @@ Both runs share one `batch` value and the same cohort, `D1`. Open a run, then **
 ## Optional: register after the discussion
 
 ```bash
-python -m reference.track --with-replay
-python -m reference.track --register RUN_ID
+uv run python -m reference.track --with-replay
+uv run python -m reference.track --register RUN_ID
 ```
 
 The first command prints the run ID to use. Registration only names a version. It changes no traffic.

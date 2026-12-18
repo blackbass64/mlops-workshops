@@ -19,7 +19,7 @@ Look at the five requests below. For each one, write down the status code you ex
 ## Run
 
 ```bash
-python -m uvicorn reference.service:app
+uv run python -m uvicorn reference.service:app
 ```
 
 Open http://127.0.0.1:8000/docs, expand **POST /score**, click **Try it out** and send each request.
@@ -43,7 +43,7 @@ Stop the server with `Ctrl+C`.
 `starter/service.py` accepts requests it should reject. Run its tests:
 
 ```bash
-python -m pytest starter
+uv run python -m pytest starter
 ```
 
 Four tests fail. Edit the `ScoreRequest` class in `starter/service.py` until all five pass. Do not change the tests. Compare your answer with `reference/service.py` when you finish.
